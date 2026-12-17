@@ -33,7 +33,11 @@ export function SiteHeader() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo & Brand */}
-            <div className="flex items-center gap-3 select-none">
+            <a
+              href="https://www.realsee.ai/"
+              aria-label="Realsee homepage"
+              className="flex items-center gap-3 select-none rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyber-brand-400 focus-visible:ring-offset-2 focus-visible:ring-offset-cyber-gray-900"
+            >
               <div className="relative group">
                 <div className="absolute -inset-1 bg-gradient-to-r from-cyber-brand-500/20 via-cyber-neon-cyan/10 to-cyber-brand-500/20 rounded-2xl blur-sm group-hover:blur-md transition-all duration-300"></div>
                 <Image
@@ -54,7 +58,7 @@ export function SiteHeader() {
                   Discover
                 </span>
               </div>
-            </div>
+            </a>
 
             {/* Navigation - Desktop */}
             <nav className="hidden lg:flex items-center space-x-8">
